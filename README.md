@@ -4,7 +4,7 @@
 
 ArchGenius is an experimental engineering software project for generating structured residential floor-plan candidates from parametric site and building inputs. Its core is written in TypeScript and is designed to keep geometry, validation, and CAD export independent of the user interface.
 
-> **Branch status:** the `main` branch still contains the earlier MVP snapshot. The substantially expanded V1.2 implementation is on [PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); integration is pending because the branches have diverged and GitHub reports merge conflicts. The latest observed CI run on the release branch passed. Do not treat the PR as merged or the main branch as containing that release.
+> **Branch and release status:** `main` still contains the earlier MVP snapshot. The published [`v1.2.0` release tag](https://github.com/amirwf3-pixel/archgenius/releases/tag/v1.2.0) is on a separate history line and is an ancestor of the expanded implementation in [draft PR #1](https://github.com/amirwf3-pixel/archgenius/pull/1); it is not reachable from `main`. The PR adds later work but currently conflicts with `main` and is not ready to merge. The latest observed CI run on the PR head passed. Do not treat the PR as merged or the `main` branch as containing the tagged release.
 
 ## What is implemented
 
