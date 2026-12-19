@@ -87,6 +87,10 @@ The next meaningful milestones are stronger candidate generation and scoring, ve
 
 The detailed checklist lives in [ROADMAP.md](ROADMAP.md).
 
+## Source documents and rights
+
+The repository also contains third-party regulatory/reference PDFs. They are source material, not original project code, and are not automatically covered by any future software license. Their copyright, permitted use, and redistribution terms must be assessed separately before republishing or bundling them in a release.
+
 ## License
 
 No license file is currently declared in this repository. Unless and until a license is added, all rights are reserved by the repository owner; do not assume permission to reuse or redistribute the code.
